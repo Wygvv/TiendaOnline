@@ -1,6 +1,7 @@
 const formulario = document.getElementById("formulario");
 const nombre = document.getElementById("nombre");
 const correo = document.getElementById("correo");
+const descripcion = document.getElementById("descripcion");
 const mensaje = document.getElementById("mensaje");
 const error = document.getElementById("error");
 
@@ -18,6 +19,12 @@ formulario.addEventListener("submit", function(e) {
   if (!correo.value.includes("@") || !correo.value.includes(".")) {
     error.textContent = "Ingresa un correo válido.";
     correo.focus();
+    return;
+  }
+
+  if (descripcion.value.trim().length < 7) {
+    error.textContent = "El mensaje debe tener al menos 7 caracteres.";
+    descripcion.focus();
     return;
   }
 
