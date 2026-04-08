@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    line-height: 1.6;
+    background: #111;
+    color: white;
+}
+
+header,section,footer {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header {
+    background: #3c3c3c;
+}
+
+.contenedor-videos,.contenedor-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card,.video-box,.formulario,.gracias-box {
+    background: #222;
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+}
+
+.card img,video,iframe{
+    width: 100%;
+    border-radius: 10px;
+}
+
+iframe,
+video {
+  height: 200px;
+  border: none;
+}
+
+.formulario {
+  width: 100%;
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+textarea,
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+button,
+.btn-volver {
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-block;
+}
+
+footer {
+  background: #000;
+}
+
+.body-gracias {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.gracias-box {
+  text-align: center;
+}
+
+.error {
+  color: #ff4d4d;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .card,
+  .video-box {
+    width: 90%;
+  }
+}

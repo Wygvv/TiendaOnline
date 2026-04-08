@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>BLACKGAMES</h1>
+        <p> Tu tienda de confianza </p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2> Videojuegos</h2>
+            <div class="contenedor-cards">
+
+                 <div class="card">
+                    <img src="Img/HOL.jpg" alt="HOL">
+                    <h3>High On Life</h3>        
+                 </div>
+
+                 <div class="card">
+                    <img src="Img/RL.jpg" alt="RL">
+                    <h3>Rocket League</h3>        
+                 </div>
+
+                 <div class="card">
+                    <img src="Img/DS3.jpg" alt="DS3">
+                    <h3>Dark Souls 3</h3>        
+                 </div>
+
+                 </div>
+        </section>
+
+        <section>
+            <h2> Trailers </h2>
+            <div class="contenedor-videos">
+
+                <div class="video-box">
+                    <video controls>
+                        <source src="Video/HOL.mp4" type="video/mp4">
+                    </video>
+                </div>
+                
+                <div class="video-box">
+                    <video controls>
+                        <source src="Video/Rl.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="video-box">
+                        <iframe src="https://www.youtube.com/embed/cWBwFhUv1-8?start=2" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+        <section>
+      <h2>Contáctanos</h2>
+
+      <form id="formulario" class="formulario">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="email" id="correo" placeholder="Correo electrónico" required>
+        <textarea id="mensaje" placeholder="Escribe tu mensaje" required></textarea>
+
+        <p id="error" class="error"></p>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BLACKGAMES</p>
+    </footer>
+
+    <Script src="js/script.js"></Script>
+</body>
+</html>
